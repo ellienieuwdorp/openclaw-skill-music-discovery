@@ -1,0 +1,29 @@
+{
+  "name": "openclaw-skill-music-discovery",
+  "version": "0.1.0",
+  "description": "OpenClaw skill for monitoring Bandcamp release emails and enriching with metadata from Bandcamp, Spotify, Last.fm, and web reviews",
+  "author": "Ellie Nieuwdorp",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ellienieuwdorp/openclaw-skill-music-discovery.git"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "bandcamp",
+    "music",
+    "discovery",
+    "releases"
+  ],
+  "type": "module",
+  "dependencies": {
+    "bandcamp-fetch": "^3.0.0",
+    "cheerio": "^1.0.0",
+    "imapflow": "^1.0.0",
+    "mailparser": "^3.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0"
+  }
+}
